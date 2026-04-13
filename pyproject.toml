@@ -12,7 +12,7 @@ dependencies = [
     "rich>=13.0.0",
     "boto3>=1.26.0",
     "ffmpeg-python>=0.2.0",
-    "ruff>=0.1.0"
+    "ruff>=0.15.10"
 ]
 
 [tool.hatch.build.targets.wheel]
